@@ -45,18 +45,22 @@ User Story 1: Student Registration
 - Given the student is on the registration page.
 - When the student enters valid details and clicks Register.
 - Then the student account should be created successfully.
+  
 User Story 2: Student Login
 - Given the student has a registered account.
 - When the student enters valid email and password.
 - Then the student should successfully log in.
+  
 User Story 3: View Results
 - Given the student is logged in.
 - When the student clicks on View Result.
 - Then the student should see their examination results.
+  
 User Story 4: Download Marksheet
 - Given the student result is available.
 - When the student clicks Download Marksheet.
 - Then the marksheet should be downloaded.
+  
 User Story 5: View Previous Results
 - Given the student is logged in.
 - When the student selects Previous Results.
@@ -65,26 +69,32 @@ User Story 6: Add Student Details
 - Given the admin is logged in.
 - When the admin enters student details and clicks Add.
 - Then the student details should be saved.
+  
 User Story 7: Manage Subjects
 - Given the admin is logged in.
 - When the admin adds or updates subject details.
 - Then the subject information should be updated successfully.
+  
 User Story 8: Manage Examinations
 - Given the admin is logged in.
 - When the admin adds examination details.
 - Then the examination details should be saved.
+  
 User Story 9: Publish Results
 - Given the examination results are ready.
 - When the admin clicks Publish Result.
 - Then the results should be visible to students.
+  
 User Story 10: Enter Student Marks
 - Given the teacher is logged in.
 - When the teacher enters student marks.
 - Then the marks should be saved successfully.
+  
 User Story 11: Update Student Marks
 - Given student marks are already entered.
 - When the teacher updates the marks.
 - Then the updated marks should be saved.
+  
 User Story 12: View Student Details
 - Given the teacher is logged in.
 - When the teacher searches for a student.
